@@ -1,0 +1,19 @@
+#include <stdio.h>
+int add();
+
+int main()
+{
+    int s;
+    s=add();
+    printf("sum is :%d\n",s);
+
+    return 0;
+}
+
+int add()
+{
+    int a,b;
+    printf("enter two numbers:");
+    scanf("%d %d",&a,&b);
+    return a+b;
+}
